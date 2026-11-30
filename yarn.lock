@@ -2157,10 +2157,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"daisyui@npm:^5.8.2":
-  version: 5.8.2
-  resolution: "daisyui@npm:5.8.2"
-  checksum: 10/211d195d0e03e09737466dae5f9697a3057f0dc72add1cc9c6a9de6dc099621cdadf969644c765fd08060666fc67013b2be025c5e4a93cded795845fb9fdbb32
+"daisyui@npm:^5.8.3":
+  version: 5.8.3
+  resolution: "daisyui@npm:5.8.3"
+  checksum: 10/c2ab9a29ccc439fe210fac99891b84e292e50929d19a7f855d84e9650da26a5174cbad62bba7d558e78bd959e1c8687d0a8c6b97a46477a01373f82398679a13
   languageName: node
   linkType: hard
 
@@ -5179,7 +5179,7 @@ __metadata:
     "@urql/introspection": "npm:^1.2.1"
     axios: "npm:^1.21.1"
     clsx: "npm:^2.1.1"
-    daisyui: "npm:^5.8.2"
+    daisyui: "npm:^5.8.3"
     dayjs: "npm:^1.11.23"
     eslint: "npm:9.39.5"
     eslint-config-next: "npm:16.4.6"
