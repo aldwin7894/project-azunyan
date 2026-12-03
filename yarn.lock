@@ -1203,12 +1203,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^26.6.6":
-  version: 26.6.6
-  resolution: "@types/node@npm:26.6.6"
+"@types/node@npm:^26.6.11":
+  version: 26.6.11
+  resolution: "@types/node@npm:26.6.11"
   dependencies:
     undici-types: "npm:~8.9.0"
-  checksum: 10/07c6c6fc1f5cc89c700ac9ebcebd42b000fef234bf0b80e9461a8f077105f15faf16df95b83745e0c0e37338d1fbc28cb402ef27b5787fd7a57b492c926ff7ae
+  checksum: 10/684887f6f6d1fec32605d9707a11614ededc482b270708d7da0aad6ef2a8641d3aad52c060178450373f88d770743cd43f0d43f9d977da6813b020639e800f58
   languageName: node
   linkType: hard
 
@@ -2157,10 +2157,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"daisyui@npm:^5.8.2":
-  version: 5.8.2
-  resolution: "daisyui@npm:5.8.2"
-  checksum: 10/211d195d0e03e09737466dae5f9697a3057f0dc72add1cc9c6a9de6dc099621cdadf969644c765fd08060666fc67013b2be025c5e4a93cded795845fb9fdbb32
+"daisyui@npm:^5.8.3":
+  version: 5.8.3
+  resolution: "daisyui@npm:5.8.3"
+  checksum: 10/c2ab9a29ccc439fe210fac99891b84e292e50929d19a7f855d84e9650da26a5174cbad62bba7d558e78bd959e1c8687d0a8c6b97a46477a01373f82398679a13
   languageName: node
   linkType: hard
 
@@ -3704,13 +3704,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"iron-session@npm:^9.1.0":
-  version: 9.1.0
-  resolution: "iron-session@npm:9.1.0"
+"iron-session@npm:^9.1.1":
+  version: 9.1.1
+  resolution: "iron-session@npm:9.1.1"
   dependencies:
     cookie: "npm:^2.0.1"
     iron-webcrypto: "npm:^2.0.0"
-  checksum: 10/276802336ea24c98cc3cffd46ce68fc8463d94d12ef8f6a6328a81a320ac25cda604dbef5fda02acd893e1cc0d2a2aa964f4f91729da663cd6e3cdd39aa5922c
+  checksum: 10/89a109ba5730c0636c749003fc131c9ef31bcd327d6ff5e32f09aa5086696825cd36a33c9e5b848b3ec0d6698f25db995e661eb0ae52bc7f2b48673117fe9281
   languageName: node
   linkType: hard
 
@@ -4610,9 +4610,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mongodb@npm:~7.8":
-  version: 7.8.0
-  resolution: "mongodb@npm:7.8.0"
+"mongodb@npm:~7.9":
+  version: 7.9.1
+  resolution: "mongodb@npm:7.9.1"
   dependencies:
     "@mongodb-js/saslprep": "npm:^1.5.0"
     bson: "npm:^7.3.2"
@@ -4640,22 +4640,22 @@ __metadata:
       optional: true
     socks:
       optional: true
-  checksum: 10/adf0577d07a0dfc588a2103010ddbbdee840df5b2f6866890825005540f500224a4a7ea2f793879c66288997dceb64b2f2be68ee3c0ea664da29593711e47359
+  checksum: 10/628d04d9961dacc6ff31c4246b4734c9e0a1890d56d0cb85ec9f106b93759e488da5421e4423578f91dde9b6466bb75a3b324f33f8c7e912590655e296a2bb7c
   languageName: node
   linkType: hard
 
-"mongoose@npm:^9.12.3":
-  version: 9.12.3
-  resolution: "mongoose@npm:9.12.3"
+"mongoose@npm:^9.13.1":
+  version: 9.13.1
+  resolution: "mongoose@npm:9.13.1"
   dependencies:
     "@standard-schema/spec": "npm:^1.1.0"
     kareem: "npm:3.4.1"
-    mongodb: "npm:~7.8"
+    mongodb: "npm:~7.9"
     mpath: "npm:0.9.0"
     mquery: "npm:6.0.1"
     ms: "npm:2.1.3"
     sift: "npm:17.1.4"
-  checksum: 10/286710cebb37fd2df1d02afda0a87a9ed848b6373f74400d6756cae52ba9045b24499eb30f638c1f2d5da7a4cb5f30a5a363634ddb6e0db5ca8e0c273b6b0a6a
+  checksum: 10/212e001f022afd572d37025094e3bf23c8336488f0c0fe0f5d8080eec42732eb685a9fb68acb71d334dd1988546a8834a1df51d425fc84e63ee2f82fa8689954
   languageName: node
   linkType: hard
 
@@ -5171,7 +5171,7 @@ __metadata:
     "@iconify/tailwind4": "npm:^1.2.3"
     "@tailwindcss/postcss": "npm:^4.3.5"
     "@types/lodash": "npm:^4.17.27"
-    "@types/node": "npm:^26.6.6"
+    "@types/node": "npm:^26.6.11"
     "@types/react": "npm:^19.3.0"
     "@types/react-dom": "npm:^19.3.0"
     "@uidotdev/usehooks": "npm:^2.4.1"
@@ -5179,7 +5179,7 @@ __metadata:
     "@urql/introspection": "npm:^1.2.1"
     axios: "npm:^1.21.1"
     clsx: "npm:^2.1.1"
-    daisyui: "npm:^5.8.2"
+    daisyui: "npm:^5.8.3"
     dayjs: "npm:^1.11.23"
     eslint: "npm:9.39.5"
     eslint-config-next: "npm:16.4.6"
@@ -5188,9 +5188,9 @@ __metadata:
     eslint-plugin-tailwindcss: "npm:^4.4.0"
     globals: "npm:^17.14.0"
     graphql: "npm:^17.1.0"
-    iron-session: "npm:^9.1.0"
+    iron-session: "npm:^9.1.1"
     lodash: "npm:^4.18.1"
-    mongoose: "npm:^9.12.3"
+    mongoose: "npm:^9.13.1"
     next: "npm:16.4.6"
     next-connect: "npm:^1.0.0"
     oauth-pkce: "npm:^0.0.7"
