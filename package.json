@@ -38,7 +38,7 @@
     "@tailwindcss/postcss": "^4.3.5",
     "@types/lodash": "^4.17.27",
     "@types/node": "^26.6.11",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@urql/introspection": "^1.2.1",
     "daisyui": "^5.8.3",
