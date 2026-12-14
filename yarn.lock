@@ -1484,16 +1484,26 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@urql/exchange-graphcache@npm:^9.0.2":
-  version: 9.0.2
-  resolution: "@urql/exchange-graphcache@npm:9.0.2"
+"@urql/core@npm:^6.0.4":
+  version: 6.0.4
+  resolution: "@urql/core@npm:6.0.4"
   dependencies:
     "@0no-co/graphql.web": "npm:^1.0.13"
-    "@urql/core": "npm:^6.0.3"
+    wonka: "npm:^6.3.2"
+  checksum: 10/709622db5be9c6a955f7b6ac8620ee7de2f1c5efef30d6978c8cd0a5e7f17eb634494df068cde241ae5a1740b8583fa2bf04a9f70138ebf15eee47c2e5f73879
+  languageName: node
+  linkType: hard
+
+"@urql/exchange-graphcache@npm:^9.0.3":
+  version: 9.0.3
+  resolution: "@urql/exchange-graphcache@npm:9.0.3"
+  dependencies:
+    "@0no-co/graphql.web": "npm:^1.0.13"
+    "@urql/core": "npm:^6.0.4"
     wonka: "npm:^6.3.2"
   peerDependencies:
     "@urql/core": ^6.0.0
-  checksum: 10/81cbae890a1b481daeda9cc8313acd61ccd080e120573a0e73347717e00e6da98afb1312d50e7eb87e4021424fab9643ca34ab35417d64edd5591e40d463cb78
+  checksum: 10/5c02847570ce3a409178e64085f36f43d7085d926f9c3bd0dea8e915e32393c898227ce2981b4d844121eac03d19e537c52bb8c1d31d02dea9886449e762db59
   languageName: node
   linkType: hard
 
@@ -5175,7 +5185,7 @@ __metadata:
     "@types/react": "npm:^19.3.3"
     "@types/react-dom": "npm:^19.3.0"
     "@uidotdev/usehooks": "npm:^2.4.1"
-    "@urql/exchange-graphcache": "npm:^9.0.2"
+    "@urql/exchange-graphcache": "npm:^9.0.3"
     "@urql/introspection": "npm:^1.2.1"
     axios: "npm:^1.21.1"
     clsx: "npm:^2.1.1"
