@@ -1474,16 +1474,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@urql/core@npm:^6.0.3":
-  version: 6.0.3
-  resolution: "@urql/core@npm:6.0.3"
-  dependencies:
-    "@0no-co/graphql.web": "npm:^1.0.13"
-    wonka: "npm:^6.3.2"
-  checksum: 10/8a4db11b466276fc9239425ea6b8b427e4a72894ece12b3fb382a51b522d65142891f57ba30d6217ca2d944c4df997a7353ed40cbed7e775342907b07e64ad5b
-  languageName: node
-  linkType: hard
-
 "@urql/core@npm:^6.0.4":
   version: 6.0.4
   resolution: "@urql/core@npm:6.0.4"
@@ -5212,7 +5202,7 @@ __metadata:
     swr: "npm:^2.5.1"
     tailwindcss: "npm:^4.3.5"
     typescript: "npm:^6.0.3"
-    urql: "npm:^5.0.4"
+    urql: "npm:^5.0.5"
     zustand: "npm:^5.1.0"
   languageName: unknown
   linkType: soft
@@ -6445,16 +6435,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"urql@npm:^5.0.4":
-  version: 5.0.4
-  resolution: "urql@npm:5.0.4"
+"urql@npm:^5.0.5":
+  version: 5.0.5
+  resolution: "urql@npm:5.0.5"
   dependencies:
-    "@urql/core": "npm:^6.0.3"
+    "@urql/core": "npm:^6.0.4"
     wonka: "npm:^6.3.2"
   peerDependencies:
     "@urql/core": ^6.0.0
     react: ">= 16.8.0"
-  checksum: 10/f7696d26a9fe621e973abf5adc2a215075be84a6a0e3adfe8c6e321189478cab94ae1e4ae14057adce526e2e2243b3f85f901904f3cf747153e833e62f0c7d5f
+  checksum: 10/c6a79dbee8eaa7385cb780d8d99b12670494ccefe015f183b4a3dab54fdc389b44e2ab17f0e188e93dcd1d201c4f964f05bbb6a7158096c3e0f82d15cfa36d0d
   languageName: node
   linkType: hard
 
