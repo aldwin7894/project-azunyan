@@ -47,7 +47,7 @@
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-tailwindcss": "^4.4.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "graphql": "^17.1.0",
     "postcss": "^8.5.34",
     "prettier": "^3.10.1",
