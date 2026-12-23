@@ -1474,16 +1474,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@urql/core@npm:^6.0.3":
-  version: 6.0.3
-  resolution: "@urql/core@npm:6.0.3"
-  dependencies:
-    "@0no-co/graphql.web": "npm:^1.0.13"
-    wonka: "npm:^6.3.2"
-  checksum: 10/8a4db11b466276fc9239425ea6b8b427e4a72894ece12b3fb382a51b522d65142891f57ba30d6217ca2d944c4df997a7353ed40cbed7e775342907b07e64ad5b
-  languageName: node
-  linkType: hard
-
 "@urql/core@npm:^6.0.4":
   version: 6.0.4
   resolution: "@urql/core@npm:6.0.4"
@@ -3454,10 +3444,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globals@npm:^17.14.0":
-  version: 17.14.0
-  resolution: "globals@npm:17.14.0"
-  checksum: 10/3d889e226ee8f4401abc568cd853d017b6407b24744c28b3d8260c65200174082bb77eeefecf4d2b40ab48e9484a2b163b1372c8addf782f49ecd546faf27ceb
+"globals@npm:^17.15.0":
+  version: 17.15.0
+  resolution: "globals@npm:17.15.0"
+  checksum: 10/0051f5dfa091565380670fe3654eb062cc98b2db78855587d92489c9693d4b71fab107d26bee3951fffa65551d6afccfe16f8e66cd2859f05d813840c1dfbc07
   languageName: node
   linkType: hard
 
@@ -4654,9 +4644,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mongoose@npm:^9.13.1":
-  version: 9.13.1
-  resolution: "mongoose@npm:9.13.1"
+"mongoose@npm:^9.13.6":
+  version: 9.13.6
+  resolution: "mongoose@npm:9.13.6"
   dependencies:
     "@standard-schema/spec": "npm:^1.1.0"
     kareem: "npm:3.4.1"
@@ -4665,7 +4655,7 @@ __metadata:
     mquery: "npm:6.0.1"
     ms: "npm:2.1.3"
     sift: "npm:17.1.4"
-  checksum: 10/212e001f022afd572d37025094e3bf23c8336488f0c0fe0f5d8080eec42732eb685a9fb68acb71d334dd1988546a8834a1df51d425fc84e63ee2f82fa8689954
+  checksum: 10/bcbf2fa09c4771c7443048943e4936e0dbbd2f703a34d94490b66cc53a8d5cfbdf98ac5c6261e55f90c139b78e95b902c9c7c22e83bddb78e06025e4de795314
   languageName: node
   linkType: hard
 
@@ -5133,14 +5123,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.5.34":
-  version: 8.5.34
-  resolution: "postcss@npm:8.5.34"
+"postcss@npm:^8.5.35":
+  version: 8.5.35
+  resolution: "postcss@npm:8.5.35"
   dependencies:
     nanoid: "npm:^3.3.20"
     picocolors: "npm:^1.1.1"
-    source-map-js: "npm:^1.2.4"
-  checksum: 10/c482835c943ac8fc1cc983e6901ea3810eca51a6e8f541ca269e1fc572618118b93f5bf3abd1644bd18c29c62ad4187c7699a86e499df40803a6c77a97d9bfe1
+    source-map-js: "npm:^1.3.0"
+  checksum: 10/805eb45fd74ef3382441bf5a527072126178fd3350c512c24da271b72fb29b862e2b96fd58fa06effd6c85726bdc96a2103b8830d4aecad0e9efd3277e18a722
   languageName: node
   linkType: hard
 
@@ -5196,15 +5186,15 @@ __metadata:
     eslint-config-prettier: "npm:^10.1.9"
     eslint-plugin-prettier: "npm:^5.5.7"
     eslint-plugin-tailwindcss: "npm:^4.4.0"
-    globals: "npm:^17.14.0"
+    globals: "npm:^17.15.0"
     graphql: "npm:^17.1.0"
     iron-session: "npm:^9.1.1"
     lodash: "npm:^4.18.1"
-    mongoose: "npm:^9.13.1"
+    mongoose: "npm:^9.13.6"
     next: "npm:16.4.6"
     next-connect: "npm:^1.0.0"
     oauth-pkce: "npm:^0.0.7"
-    postcss: "npm:^8.5.34"
+    postcss: "npm:^8.5.35"
     prettier: "npm:^3.10.1"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
@@ -5212,7 +5202,7 @@ __metadata:
     swr: "npm:^2.5.1"
     tailwindcss: "npm:^4.3.5"
     typescript: "npm:^6.0.3"
-    urql: "npm:^5.0.4"
+    urql: "npm:^5.0.5"
     zustand: "npm:^5.1.0"
   languageName: unknown
   linkType: soft
@@ -5532,24 +5522,15 @@ __metadata:
   linkType: hard
 
 "semver@npm:^6.3.1":
-  version: 6.3.1
-  resolution: "semver@npm:6.3.1"
+  version: 6.3.2
+  resolution: "semver@npm:6.3.2"
   bin:
     semver: bin/semver.js
-  checksum: 10/1ef3a85bd02a760c6ef76a45b8c1ce18226de40831e02a00bad78485390b98b6ccaa31046245fc63bba4a47a6a592b6c7eedc65cc47126e60489f9cc1ce3ed7e
+  checksum: 10/57f6808743a77f209a9a53bd3eac1c4e83f4be00f83798bffd3af4d383511da3a9dd06cc29a0284c944136d5d90a7a25a175e8e587c75d62b2bb57794e98f8a0
   languageName: node
   linkType: hard
 
-"semver@npm:^7.7.3":
-  version: 7.7.4
-  resolution: "semver@npm:7.7.4"
-  bin:
-    semver: bin/semver.js
-  checksum: 10/26bdc6d58b29528f4142d29afb8526bc335f4fc04c4a10f2b98b217f277a031c66736bf82d3d3bb354a2f6a3ae50f18fd62b053c4ac3f294a3d10a61f5075b75
-  languageName: node
-  linkType: hard
-
-"semver@npm:^7.8.5":
+"semver@npm:^7.7.3, semver@npm:^7.8.5":
   version: 7.8.5
   resolution: "semver@npm:7.8.5"
   bin:
@@ -5822,7 +5803,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"source-map-js@npm:^1.2.4":
+"source-map-js@npm:^1.3.0":
   version: 1.3.0
   resolution: "source-map-js@npm:1.3.0"
   checksum: 10/69446094b672c6f6117282462f8b4c97d6cc4a03ef376b14cc1ce7f35e10931bb4cc5e03dffcc6477692653bf88e1597d613bf714683e6815f492ed6aed062f2
@@ -6445,16 +6426,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"urql@npm:^5.0.4":
-  version: 5.0.4
-  resolution: "urql@npm:5.0.4"
+"urql@npm:^5.0.5":
+  version: 5.0.5
+  resolution: "urql@npm:5.0.5"
   dependencies:
-    "@urql/core": "npm:^6.0.3"
+    "@urql/core": "npm:^6.0.4"
     wonka: "npm:^6.3.2"
   peerDependencies:
     "@urql/core": ^6.0.0
     react: ">= 16.8.0"
-  checksum: 10/f7696d26a9fe621e973abf5adc2a215075be84a6a0e3adfe8c6e321189478cab94ae1e4ae14057adce526e2e2243b3f85f901904f3cf747153e833e62f0c7d5f
+  checksum: 10/c6a79dbee8eaa7385cb780d8d99b12670494ccefe015f183b4a3dab54fdc389b44e2ab17f0e188e93dcd1d201c4f964f05bbb6a7158096c3e0f82d15cfa36d0d
   languageName: node
   linkType: hard
 
