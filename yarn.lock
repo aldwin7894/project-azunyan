@@ -479,12 +479,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@iconify-json/simple-icons@npm:^1.2.104":
-  version: 1.2.104
-  resolution: "@iconify-json/simple-icons@npm:1.2.104"
+"@iconify-json/simple-icons@npm:^1.2.107":
+  version: 1.2.107
+  resolution: "@iconify-json/simple-icons@npm:1.2.107"
   dependencies:
     "@iconify/types": "npm:*"
-  checksum: 10/807ca9171f3453d0186b1b8082c4793ed6b921d565777f26215ec3f1a07ab52cf9ae954f4120771d36f444283d0128c1c3f9cfc6e550c65a40bbfb7e93e5c8f9
+  checksum: 10/2b6f6739f4e23327a79f9b363160cad84845fe83966cd1d15cc926d10c790fb3b08d050899cd9391f124c80cff9d5d5e489caf48ab8e9e547883d247b61fc71b
   languageName: node
   linkType: hard
 
@@ -5167,7 +5167,7 @@ __metadata:
     "@eslint/eslintrc": "npm:^3.3.7"
     "@eslint/js": "npm:^10.0.1"
     "@iconify-json/mdi": "npm:^1.2.3"
-    "@iconify-json/simple-icons": "npm:^1.2.104"
+    "@iconify-json/simple-icons": "npm:^1.2.107"
     "@iconify/tailwind4": "npm:^1.2.3"
     "@tailwindcss/postcss": "npm:^4.3.5"
     "@types/lodash": "npm:^4.17.28"
